@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Fankare Privacy Guard</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="brand-mark">FK</span>
+      <div>
+        <h1>Privacy Guard</h1>
+        <p class="subtitle">Offline Photo &amp; Video Metadata Shield</p>
+      </div>
+    </div>
+    <label class="switch-label" for="toggle-enabled">
+      <input type="checkbox" id="toggle-enabled" checked />
+      <span id="status-pill" class="status-pill">ACTIVE</span>
+    </label>
+  </header>
+
+  <section class="stats-grid" aria-label="Protection statistics">
+    <div class="stat-card">
+      <span class="stat-val" id="stat-files">0</span>
+      <span class="stat-label">Uploads Protected</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-val accent" id="stat-blocks">0</span>
+      <span class="stat-label">EXIF / GPS Scrubbed</span>
+    </div>
+  </section>
+
+  <section class="drop-card">
+    <label for="manual-file-input" class="drop-label">
+      <strong>Quick Offline File Cleaner</strong>
+      <span>Clean any .JPG, .PNG, .MOV, or .MP4 locally</span>
+      <input type="file" id="manual-file-input" accept=".jpg,.jpeg,.png,.mov,.mp4,.m4v" />
+    </label>
+    <p id="manual-result" class="manual-result" role="status" aria-live="polite"></p>
+  </section>
+
+  <footer class="footer">
+    <button type="button" id="reset-stats-btn" class="ghost-btn">Reset Counter</button>
+    <a href="https://fankare.vip/tools" target="_blank" rel="noopener noreferrer" class="cta-link">
+      24 Free Creator Tools →
+    </a>
+  </footer>
+
+  <script src="../lib/sanitizer.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

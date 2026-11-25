@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Fankare Privacy Guard — Photo & Video EXIF/GPS Stripper",
+  "version": "1.0.0",
+  "description": "Automatically strips hidden GPS coordinates, camera serials, and timestamps from photos and .MOV/.MP4 videos before you upload.",
+  "homepage_url": "https://fankare.vip/tools",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Fankare Privacy Guard",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*",
+        "https://*.reddit.com/*",
+        "https://*.instagram.com/*",
+        "https://*.threads.net/*",
+        "https://bsky.app/*",
+        "https://discord.com/*",
+        "https://web.telegram.org/*",
+        "https://onlyfans.com/*",
+        "https://fansly.com/*",
+        "https://*.loyalfans.com/*",
+        "https://*.manyvids.com/*",
+        "https://*.patreon.com/*",
+        "https://fankare.vip/*"
+      ],
+      "js": [
+        "lib/sanitizer.js",
+        "content/privacy-guard.js"
+      ],
+      "css": [
+        "content/privacy-guard.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

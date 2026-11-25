@@ -10,6 +10,7 @@ rm -f "$CHROME_OUT" "$FIREFOX_OUT"
 
 zip -r "$CHROME_OUT" . \
   -x ".git/*" \
+  -x ".gitignore" \
   -x "CHROMEWEBSTORE.md" \
   -x "PRIVACY_POLICY.md" \
   -x "README.md" \

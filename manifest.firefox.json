@@ -1,13 +1,22 @@
 {
   "manifest_version": 3,
-  "name": "Fankare Privacy Guard — Photo & Video EXIF/GPS Stripper",
+  "name": "Fankare Privacy Guard: EXIF & GPS Stripper",
+  "short_name": "PrivacyGuard",
   "version": "1.0.0",
   "description": "Automatically strips hidden GPS coordinates, camera serials, and timestamps from photos and .MOV/.MP4 videos before you upload.",
   "homepage_url": "https://fankare.vip/tools",
   "browser_specific_settings": {
     "gecko": {
       "id": "privacy-guard@fankare.vip",
-      "strict_min_version": "109.0"
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
     }
   },
   "permissions": [

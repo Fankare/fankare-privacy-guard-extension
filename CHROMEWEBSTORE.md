@@ -1,11 +1,11 @@
-# Chrome Web Store Listing — Fankare Privacy Guard — Photo & Video EXIF/GPS Stripper
+# Chrome Web Store Listing — Fankare Privacy Guard: EXIF & GPS Stripper
 
-> Last Updated: 2026-11-24
+> Last Updated: 2026-12-04
 
 ## Store Listing
 
 **Extension Name** [REQUIRED]
-Fankare Privacy Guard — Photo & Video EXIF/GPS Stripper
+Fankare Privacy Guard: EXIF & GPS Stripper
 
 **Short Description** [REQUIRED]
 Automatically strips hidden GPS coordinates, camera serials, and timestamps from photos and .MOV/.MP4 videos before you upload.
